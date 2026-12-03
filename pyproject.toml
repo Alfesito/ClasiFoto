@@ -1,0 +1,6 @@
+[project]
+name = "clasifoto"
+version = "0.1.0"
+description = "Organización local y no destructiva de fotos y vídeos"
+requires-python = ">=3.12"
+
