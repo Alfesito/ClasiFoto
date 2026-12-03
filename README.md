@@ -27,7 +27,7 @@ Sin ExifTool, la aplicación puede continuar con la fecha de modificación y los
 Abre Terminal en la carpeta del proyecto:
 
 ```bash
-cd "/ruta/a/Agrupar-foto"
+cd "/ruta/a/ClasiFoto"
 ```
 
 Indica primero la carpeta de origen y luego la de destino:
